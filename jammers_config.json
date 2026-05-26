@@ -1,0 +1,56 @@
+{
+  "jammers": [
+    {
+      "id": "radar_2",
+      "name": "radar干扰机2",
+      "type": "radar",
+      "ip": "172.16.10.31",
+      "location": [
+        113.058002,
+        28.662735,
+        67.3
+      ],
+      "status": "idle",
+      "power": 1.0
+    },
+    {
+      "id": "comm_1",
+      "name": "communication干扰机1",
+      "type": "communication",
+      "ip": "172.16.10.34",
+      "location": [
+        113.21,
+        28.295,
+        0.0
+      ],
+      "status": "idle",
+      "power": 1.0
+    },
+    {
+      "id": "radar_1",
+      "name": "radar干扰机1",
+      "type": "radar",
+      "ip": "172.16.10.32",
+      "location": [
+        112.0,
+        28.1,
+        50.0
+      ],
+      "status": "idle",
+      "power": 1.0
+    },
+    {
+      "id": "comm_2",
+      "name": "communication干扰机2",
+      "type": "communication",
+      "ip": "172.16.10.33",
+      "location": [
+        112.98941,
+        28.24236,
+        50.0
+      ],
+      "status": "idle",
+      "power": 1.0
+    }
+  ]
+}

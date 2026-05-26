@@ -1,0 +1,3461 @@
+{
+  "fusion_data": [
+    {
+      "timestamp": "2026-04-22 15:03:52",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730217157,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00814350629535,
+              28.119257142848635,
+              645.580541265825
+            ],
+            "speed": [
+              115.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:03:53",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730218178,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00835723867844,
+              28.118484010336534,
+              649.0761388489097
+            ],
+            "speed": [
+              94.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:03:56",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730223285,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.0078179280187,
+              28.117761921656722,
+              647.451336694835
+            ],
+            "speed": [
+              19.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:03:57",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730224306,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00768258303381,
+              28.117680075427792,
+              641.9160189750968
+            ],
+            "speed": [
+              17.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:03:58",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730226392,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00747523717118,
+              28.117335851620616,
+              646.1535300866045
+            ],
+            "speed": [
+              18.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:03:59",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730228436,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00722816640841,
+              28.11709774235785,
+              641.1024013067386
+            ],
+            "speed": [
+              17.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:00",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730229455,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00709939541858,
+              28.116987164337857,
+              646.5045915341335
+            ],
+            "speed": [
+              17.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:01",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730231501,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00685537333563,
+              28.11676706863595,
+              641.6790331261494
+            ],
+            "speed": [
+              16.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:02",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730232546,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00672831663884,
+              28.11666151006543,
+              645.2358666466879
+            ],
+            "speed": [
+              16.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:03",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730233586,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00660108556816,
+              28.116541687925118,
+              644.3641946040759
+            ],
+            "speed": [
+              16.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:08",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730242825,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00546203583778,
+              28.115482518047163,
+              645.4531985648489
+            ],
+            "speed": [
+              16.9,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:09",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730243845,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00533511015253,
+              28.1153563211657,
+              644.9330672993989
+            ],
+            "speed": [
+              17.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:10",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730245887,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00504310046064,
+              28.115161308604616,
+              641.2205360875852
+            ],
+            "speed": [
+              17.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:11",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730246909,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00490049447943,
+              28.11504399215591,
+              646.1321547224999
+            ],
+            "speed": [
+              17.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:12",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730248953,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00461488037303,
+              28.11479055481311,
+              648.8277670204985
+            ],
+            "speed": [
+              18.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:13",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730251039,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00432702884922,
+              28.114530680954505,
+              642.4857228486815
+            ],
+            "speed": [
+              18.5,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:14",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730252059,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00418579024362,
+              28.11440148018285,
+              645.6025439214343
+            ],
+            "speed": [
+              18.5,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:15",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730254103,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00391185542257,
+              28.114145288885094,
+              645.1900688514025
+            ],
+            "speed": [
+              18.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:16",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730255125,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00378158006326,
+              28.11402714121828,
+              635.3982315570724
+            ],
+            "speed": [
+              18.7,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:17",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730257169,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.0035105925326,
+              28.113776181603413,
+              648.0017536547521
+            ],
+            "speed": [
+              18.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:18",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730258190,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00337545007817,
+              28.113645632574844,
+              653.325239716549
+            ],
+            "speed": [
+              18.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:19",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730260236,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00313983967143,
+              28.113321994973518,
+              648.69276175775
+            ],
+            "speed": [
+              19.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:20",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730261262,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 1,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.0030103453124,
+              28.113183439472476,
+              648.0765180514844
+            ],
+            "speed": [
+              18.9,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 1
+    },
+    {
+      "timestamp": "2026-04-22 15:04:21",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730263297,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 2,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00274127863449,
+              28.11293930598848,
+              647.4326248931685
+            ],
+            "speed": [
+              18.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              112.00162861409065,
+              28.113574807531162,
+              673.3670653099281
+            ],
+            "speed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 2
+    },
+    {
+      "timestamp": "2026-04-22 15:04:22",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730264318,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 2,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00260206078242,
+              28.112833871235576,
+              649.6979099412688
+            ],
+            "speed": [
+              17.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              112.0015556750834,
+              28.113501837605085,
+              666.3636413797767
+            ],
+            "speed": [
+              5.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 2
+    },
+    {
+      "timestamp": "2026-04-22 15:04:23",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730266823,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 2,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00228146034664,
+              28.11258759646526,
+              648.7102356497469
+            ],
+            "speed": [
+              16.5,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              112.00126726305906,
+              28.113249215869423,
+              650.685341278984
+            ],
+            "speed": [
+              13.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 2
+    },
+    {
+      "timestamp": "2026-04-22 15:04:24",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730267829,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 2,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00216305577615,
+              28.112491285270913,
+              648.5957524943942
+            ],
+            "speed": [
+              16.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              112.00111794129322,
+              28.113155497115205,
+              650.2131225629395
+            ],
+            "speed": [
+              14.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 2
+    },
+    {
+      "timestamp": "2026-04-22 15:04:25",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730270350,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 2,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.001887233526,
+              28.112266929317155,
+              648.3290651411469
+            ],
+            "speed": [
+              15.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              112.00085369204989,
+              28.113044422789653,
+              647.4141190974844
+            ],
+            "speed": [
+              12.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 2
+    },
+    {
+      "timestamp": "2026-04-22 15:04:26",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730272504,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 2,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00167389599105,
+              28.11209339891451,
+              648.1227930854492
+            ],
+            "speed": [
+              14.7,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              112.00055793094417,
+              28.11287643423516,
+              651.6826422593215
+            ],
+            "speed": [
+              13.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 2
+    },
+    {
+      "timestamp": "2026-04-22 15:04:27",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730274522,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00098392193229,
+              28.112326640898257,
+              666.8732640267863
+            ],
+            "speed": [
+              14.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              112.00032816076107,
+              28.11278254385449,
+              657.6287438500854
+            ],
+            "speed": [
+              12.5,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.01240109090196,
+              28.124431589679787,
+              860.3746664068879
+            ],
+            "speed": [
+              13.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:28",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730276736,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00074615451749,
+              28.112065764101818,
+              651.4708839889653
+            ],
+            "speed": [
+              16.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              112.00007184084208,
+              28.112608025579352,
+              655.7163913210563
+            ],
+            "speed": [
+              12.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.01206053184568,
+              28.123990492543204,
+              838.2466675376414
+            ],
+            "speed": [
+              23.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:29",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730278922,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00049289706222,
+              28.11181951077908,
+              650.3074058626214
+            ],
+            "speed": [
+              15.9,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99984414218191,
+              28.112472213093504,
+              660.6963310018051
+            ],
+            "speed": [
+              12.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.01172892710278,
+              28.12362596261591,
+              839.5871767664705
+            ],
+            "speed": [
+              22.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:30",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730281110,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              112.00023561270005,
+              28.11156397166471,
+              645.5227469328477
+            ],
+            "speed": [
+              16.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99963406374489,
+              28.112348068627153,
+              663.2815793036348
+            ],
+            "speed": [
+              11.7,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.0113894406783,
+              28.123273853329092,
+              840.4165305711299
+            ],
+            "speed": [
+              22.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:31",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730283329,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99996783496344,
+              28.11130254161716,
+              641.2539760471697
+            ],
+            "speed": [
+              16.7,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99943981464736,
+              28.11223327840454,
+              665.6720300163979
+            ],
+            "speed": [
+              11.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.01102620942794,
+              28.122899997243128,
+              842.3181275894577
+            ],
+            "speed": [
+              23.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:32",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730285341,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.9997105506968,
+              28.11107621466595,
+              634.5080205357347
+            ],
+            "speed": [
+              16.9,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99900783327202,
+              28.11112733885259,
+              651.1590090373447
+            ],
+            "speed": [
+              22.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.01068475790977,
+              28.12255046124536,
+              854.6719761454588
+            ],
+            "speed": [
+              24.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:33",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730287489,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99936701136444,
+              28.110866273291776,
+              640.4250350449664
+            ],
+            "speed": [
+              17.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99876565850313,
+              28.110778794970855,
+              648.2288865939717
+            ],
+            "speed": [
+              21.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.0103129618505,
+              28.12219484203162,
+              882.1421217807539
+            ],
+            "speed": [
+              26.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:34",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730289608,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.9989580691185,
+              28.11072928252716,
+              670.9407251117242
+            ],
+            "speed": [
+              21.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99833958545891,
+              28.110689142536497,
+              649.3057507046811
+            ],
+            "speed": [
+              18.9,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.0099561987227,
+              28.121854253218594,
+              895.9615241366193
+            ],
+            "speed": [
+              24.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:35",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730291713,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99854124218689,
+              28.110612259752926,
+              696.4206918732228
+            ],
+            "speed": [
+              21.9,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99806104061193,
+              28.110578725994728,
+              648.3128204271405
+            ],
+            "speed": [
+              16.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00961679400413,
+              28.121510025065916,
+              891.6065200599232
+            ],
+            "speed": [
+              23.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:36",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730293794,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99813345308166,
+              28.110517165517344,
+              705.1202172246445
+            ],
+            "speed": [
+              19.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99754215869069,
+              28.11060144606484,
+              647.3560687749039
+            ],
+            "speed": [
+              17.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00927723671235,
+              28.121166257181443,
+              889.2571329427581
+            ],
+            "speed": [
+              23.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:37",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730295917,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99770929411565,
+              28.11040408656259,
+              709.8616945480026
+            ],
+            "speed": [
+              19.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99714508328272,
+              28.110550587397267,
+              650.8956754892637
+            ],
+            "speed": [
+              17.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.008927141445,
+              28.120811917033173,
+              892.572940959913
+            ],
+            "speed": [
+              23.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:38",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730298115,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99727137425593,
+              28.110265577695245,
+              710.2109042319261
+            ],
+            "speed": [
+              19.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99667771773125,
+              28.11047985994481,
+              647.7078806882722
+            ],
+            "speed": [
+              18.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00855297241827,
+              28.12042583945794,
+              891.6319047772951
+            ],
+            "speed": [
+              24.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:39",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730300213,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99686648169035,
+              28.110121529503,
+              703.8651046593928
+            ],
+            "speed": [
+              19.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.9963261833028,
+              28.110416611483252,
+              645.4126093647618
+            ],
+            "speed": [
+              17.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.0081963512571,
+              28.120016242607132,
+              887.430939759111
+            ],
+            "speed": [
+              25.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:40",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730301225,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99667368668477,
+              28.110047966343377,
+              700.2892843600607
+            ],
+            "speed": [
+              19.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99611468803282,
+              28.110365615643666,
+              642.4908824774802
+            ],
+            "speed": [
+              17.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00802617719417,
+              28.119827972121794,
+              882.6039526708736
+            ],
+            "speed": [
+              25.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:41",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730303506,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.9962398216821,
+              28.109888657936697,
+              694.9091809221867
+            ],
+            "speed": [
+              19.5,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99569757030712,
+              28.110269034472466,
+              640.685585017079
+            ],
+            "speed": [
+              17.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.0076385167285,
+              28.119430283480675,
+              868.4236628041905
+            ],
+            "speed": [
+              25.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:42",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730305610,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99583582643625,
+              28.109750027146024,
+              689.9286440543246
+            ],
+            "speed": [
+              19.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99529967933994,
+              28.11020396939657,
+              644.5340463011765
+            ],
+            "speed": [
+              17.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00727276598536,
+              28.11904776861365,
+              864.9757811409454
+            ],
+            "speed": [
+              25.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:43",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730307821,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99543655883892,
+              28.109624508900175,
+              682.3984246381708
+            ],
+            "speed": [
+              18.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99491523103516,
+              28.110138956574012,
+              648.3457715014017
+            ],
+            "speed": [
+              17.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00690466340225,
+              28.118666450963747,
+              855.7510283911128
+            ],
+            "speed": [
+              24.6,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:44",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730310000,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99506492087633,
+              28.109478018799123,
+              671.0893183754328
+            ],
+            "speed": [
+              18.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99449967922529,
+              28.10989233240858,
+              650.8123691464366
+            ],
+            "speed": [
+              18.5,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00651396094344,
+              28.11825832551815,
+              853.3982728092386
+            ],
+            "speed": [
+              25.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:45",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730312058,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99473785478197,
+              28.109354841368805,
+              663.4117571955675
+            ],
+            "speed": [
+              17.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99412262457336,
+              28.109490598091774,
+              648.4623849401735
+            ],
+            "speed": [
+              20.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00613552546028,
+              28.11777579140802,
+              853.1513508458837
+            ],
+            "speed": [
+              28.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:46",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730314192,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99441100167437,
+              28.109235805999905,
+              655.109612347576
+            ],
+            "speed": [
+              16.5,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99371358211536,
+              28.10913852749994,
+              648.6421978346132
+            ],
+            "speed": [
+              22.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00575721976846,
+              28.117354695859596,
+              854.9232851080712
+            ],
+            "speed": [
+              27.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:47",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730316298,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99408293368576,
+              28.109113683452335,
+              651.4274117992538
+            ],
+            "speed": [
+              16.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99336442404672,
+              28.10888077535783,
+              650.4065539990848
+            ],
+            "speed": [
+              21.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00540668550506,
+              28.11700430676718,
+              855.3262816964665
+            ],
+            "speed": [
+              25.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:48",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730318510,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99372054423387,
+              28.108988145740415,
+              655.6001051906198
+            ],
+            "speed": [
+              16.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99301940586909,
+              28.10886921499013,
+              659.4347062116054
+            ],
+            "speed": [
+              18.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00502495788047,
+              28.11664723416358,
+              860.4620357337838
+            ],
+            "speed": [
+              24.3,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:49",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730320699,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99333141421924,
+              28.10886617447993,
+              677.05757059568
+            ],
+            "speed": [
+              18.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.9926558544202,
+              28.10879502850445,
+              654.9497939288663
+            ],
+            "speed": [
+              16.7,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00462877736094,
+              28.116275852314626,
+              875.6114109265625
+            ],
+            "speed": [
+              25.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:50",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730322793,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99294645860326,
+              28.1087510555728,
+              693.7340003593192
+            ],
+            "speed": [
+              19.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99232263210499,
+              28.108768375403415,
+              656.7469630903546
+            ],
+            "speed": [
+              15.7,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00426447510561,
+              28.115931081211926,
+              874.8679013191171
+            ],
+            "speed": [
+              24.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:51",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730324981,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99253444683764,
+              28.108631741208594,
+              699.0967528864545
+            ],
+            "speed": [
+              18.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99192881936021,
+              28.108748097462293,
+              664.8422222399697
+            ],
+            "speed": [
+              16.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.003886903797,
+              28.115532483324486,
+              876.3283509570913
+            ],
+            "speed": [
+              24.7,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:52",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730326989,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99217210365993,
+              28.108511546158454,
+              690.9892594932995
+            ],
+            "speed": [
+              18.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99160255616056,
+              28.10870473006687,
+              660.4181869115625
+            ],
+            "speed": [
+              15.5,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00354195347,
+              28.115153560781174,
+              876.905254241528
+            ],
+            "speed": [
+              25.2,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:53",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730329100,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99180190570372,
+              28.108371796766008,
+              687.0822164382404
+            ],
+            "speed": [
+              18.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99126458170295,
+              28.108648227472532,
+              651.6153998092759
+            ],
+            "speed": [
+              15.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00318325847458,
+              28.114765751303928,
+              873.3363550888618
+            ],
+            "speed": [
+              25.1,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:54",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730331244,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99142652441533,
+              28.10823701796947,
+              686.3181077001658
+            ],
+            "speed": [
+              17.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99093198817584,
+              28.10857729110403,
+              654.8259268421464
+            ],
+            "speed": [
+              15.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00281728652264,
+              28.114376202635544,
+              869.3446320584343
+            ],
+            "speed": [
+              25.0,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    },
+    {
+      "timestamp": "2026-04-22 15:04:55",
+      "topic": "pg_data_processor_finish",
+      "data": {
+        "type": "simData",
+        "projectname": "1234",
+        "batch": "default",
+        "time": 1766730332323,
+        "sensor_type": "AA01",
+        "sensor_id": "0",
+        "target_number": 3,
+        "target_info": [
+          {
+            "id": "10001",
+            "class": "固定翼",
+            "location": [
+              111.99123979075952,
+              28.108169743926034,
+              684.6832982022963
+            ],
+            "speed": [
+              17.7,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10002",
+            "class": "固定翼",
+            "location": [
+              111.99074481184307,
+              28.108537798029783,
+              658.725507735238
+            ],
+            "speed": [
+              15.4,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          },
+          {
+            "id": "10003",
+            "class": "巡飞弹",
+            "location": [
+              112.00263396228053,
+              28.11418651824049,
+              867.5496540137023
+            ],
+            "speed": [
+              24.8,
+              0.0,
+              0.0
+            ],
+            "rcs": 0.0
+          }
+        ]
+      },
+      "target_count": 3
+    }
+  ],
+  "commands": [
+    {
+      "timestamp": "2026-04-22 15:03:52",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 20.45371907378296,
+        "elevation": 14.606491562587891,
+        "power": 0.0,
+        "timestamp": "20260422150352",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:03:53",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 21.74037588402949,
+        "elevation": 15.149027272533194,
+        "power": 0.0,
+        "timestamp": "20260422150353",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:03:56",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 21.216208184476695,
+        "elevation": 15.748182610131296,
+        "power": 0.0,
+        "timestamp": "20260422150356",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:03:57",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 20.96911884865289,
+        "elevation": 15.702956206662249,
+        "power": 0.0,
+        "timestamp": "20260422150357",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:03:58",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 20.822215318101694,
+        "elevation": 16.122520148306016,
+        "power": 0.0,
+        "timestamp": "20260422150358",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:03:59",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 20.44849918598674,
+        "elevation": 16.241800202398398,
+        "power": 0.0,
+        "timestamp": "20260422150359",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:00",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 20.23400437316331,
+        "elevation": 16.504834409777537,
+        "power": 0.0,
+        "timestamp": "20260422150400",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:01",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 19.829598664717025,
+        "elevation": 16.622138704346632,
+        "power": 0.0,
+        "timestamp": "20260422150401",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:02",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 19.60412538450272,
+        "elevation": 16.838843946571547,
+        "power": 0.0,
+        "timestamp": "20260422150402",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:03",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 19.390118765161144,
+        "elevation": 16.95156453938265,
+        "power": 0.0,
+        "timestamp": "20260422150403",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:08",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 17.28384736018765,
+        "elevation": 18.27611654838763,
+        "power": 0.0,
+        "timestamp": "20260422150408",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:09",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 17.036298991459482,
+        "elevation": 18.424122323367268,
+        "power": 0.0,
+        "timestamp": "20260422150409",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:10",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 16.35054290974976,
+        "elevation": 18.598527758024066,
+        "power": 0.0,
+        "timestamp": "20260422150410",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:11",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 16.029667049249735,
+        "elevation": 18.90667498913338,
+        "power": 0.0,
+        "timestamp": "20260422150411",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:12",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 15.386784689047332,
+        "elevation": 19.343988271784525,
+        "power": 0.0,
+        "timestamp": "20260422150412",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:13",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 14.71623423107143,
+        "elevation": 19.527856064107247,
+        "power": 0.0,
+        "timestamp": "20260422150413",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:14",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 14.378403949237937,
+        "elevation": 19.81313122432872,
+        "power": 0.0,
+        "timestamp": "20260422150414",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:15",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 13.707778425167028,
+        "elevation": 20.184797571543868,
+        "power": 0.0,
+        "timestamp": "20260422150415",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:16",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 13.375447274863385,
+        "elevation": 20.058876928560622,
+        "power": 0.0,
+        "timestamp": "20260422150416",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:17",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 12.667475490342467,
+        "elevation": 20.850712907041437,
+        "power": 0.0,
+        "timestamp": "20260422150417",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:18",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 12.307849708688542,
+        "elevation": 21.230362584450486,
+        "power": 0.0,
+        "timestamp": "20260422150418",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:19",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 11.74343126108833,
+        "elevation": 21.588514645150177,
+        "power": 0.0,
+        "timestamp": "20260422150419",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:20",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 11.387161090999228,
+        "elevation": 21.79903572669236,
+        "power": 0.0,
+        "timestamp": "20260422150420",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:21",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 10.584313206842133,
+        "elevation": 22.203724939921457,
+        "power": 0.0,
+        "timestamp": "20260422150421",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:22",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 10.13897449179635,
+        "elevation": 22.47338516869667,
+        "power": 0.0,
+        "timestamp": "20260422150422",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:23",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 9.082656006800095,
+        "elevation": 22.898466251302427,
+        "power": 0.0,
+        "timestamp": "20260422150423",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:24",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 8.683997212483105,
+        "elevation": 23.075140273917818,
+        "power": 0.0,
+        "timestamp": "20260422150424",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:25",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 7.727672745002315,
+        "elevation": 23.492995496862587,
+        "power": 0.0,
+        "timestamp": "20260422150425",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:26",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 6.960502345197075,
+        "elevation": 23.822106411363368,
+        "power": 0.0,
+        "timestamp": "20260422150426",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:27",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 4.027203122604747,
+        "elevation": 24.177422674409765,
+        "power": 0.0,
+        "timestamp": "20260422150427",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:28",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 3.1221126055544053,
+        "elevation": 24.1152357734113,
+        "power": 0.0,
+        "timestamp": "20260422150428",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:29",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 2.106525827438507,
+        "elevation": 24.534446254269167,
+        "power": 0.0,
+        "timestamp": "20260422150429",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:30",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 1.0295603131530566,
+        "elevation": 24.846915564010047,
+        "power": 0.0,
+        "timestamp": "20260422150430",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:31",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 359.85618143491286,
+        "elevation": 25.19454473879135,
+        "power": 0.0,
+        "timestamp": "20260422150431",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:32",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 358.67957699320016,
+        "elevation": 25.382427063432125,
+        "power": 0.0,
+        "timestamp": "20260422150432",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:33",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 354.2322758925538,
+        "elevation": 26.40904992998212,
+        "power": 0.0,
+        "timestamp": "20260422150433",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:34",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 352.1983237437977,
+        "elevation": 26.544559609051447,
+        "power": 0.0,
+        "timestamp": "20260422150434",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:35",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 350.8165854538603,
+        "elevation": 26.662107367900592,
+        "power": 0.0,
+        "timestamp": "20260422150435",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:36",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 348.4428181216812,
+        "elevation": 26.402682726905606,
+        "power": 0.0,
+        "timestamp": "20260422150436",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:37",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 346.5761599679588,
+        "elevation": 26.482603295806417,
+        "power": 0.0,
+        "timestamp": "20260422150437",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:38",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 346.80535423206186,
+        "elevation": 29.384331209116304,
+        "power": 0.0,
+        "timestamp": "20260422150438",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:39",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 344.72658369460214,
+        "elevation": 29.26855173491086,
+        "power": 0.0,
+        "timestamp": "20260422150439",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:40",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 343.7225231287138,
+        "elevation": 29.191871810692685,
+        "power": 0.0,
+        "timestamp": "20260422150440",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:41",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 341.45867455644265,
+        "elevation": 29.076907998233036,
+        "power": 0.0,
+        "timestamp": "20260422150441",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:42",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 339.3579050074376,
+        "elevation": 28.91445632078737,
+        "power": 0.0,
+        "timestamp": "20260422150442",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:43",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 337.30444814275586,
+        "elevation": 28.597354336714197,
+        "power": 0.0,
+        "timestamp": "20260422150443",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:44",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 335.33224500351304,
+        "elevation": 28.170651268455888,
+        "power": 0.0,
+        "timestamp": "20260422150444",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:45",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 333.6115902497636,
+        "elevation": 27.84516707022664,
+        "power": 0.0,
+        "timestamp": "20260422150445",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:46",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 331.9084022202397,
+        "elevation": 27.465287972924912,
+        "power": 0.0,
+        "timestamp": "20260422150446",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:47",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 330.2017450990226,
+        "elevation": 27.24851892027802,
+        "power": 0.0,
+        "timestamp": "20260422150447",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:48",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 328.3575659593073,
+        "elevation": 27.287100144272642,
+        "power": 0.0,
+        "timestamp": "20260422150448",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:49",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 326.4391415516592,
+        "elevation": 27.923770494132345,
+        "power": 0.0,
+        "timestamp": "20260422150449",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:50",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 324.58942532143493,
+        "elevation": 28.33194386625205,
+        "power": 0.0,
+        "timestamp": "20260422150450",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:51",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 322.6611409658973,
+        "elevation": 28.26565453396109,
+        "power": 0.0,
+        "timestamp": "20260422150451",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:52",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 320.9514277797358,
+        "elevation": 27.742437195611704,
+        "power": 0.0,
+        "timestamp": "20260422150452",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:53",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 319.181794489514,
+        "elevation": 27.38002531955703,
+        "power": 0.0,
+        "timestamp": "20260422150453",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:54",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 317.4462359624122,
+        "elevation": 27.101337025372047,
+        "power": 0.0,
+        "timestamp": "20260422150454",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    },
+    {
+      "timestamp": "2026-04-22 15:04:55",
+      "command": {
+        "jammer_id": "radar_1",
+        "azimuth": 316.59621804809893,
+        "elevation": 26.911305379097435,
+        "power": 0.0,
+        "timestamp": "20260422150455",
+        "ip": "172.16.10.32",
+        "jamming_mode": "suppress"
+      }
+    }
+  ],
+  "export_time": "2026-04-22 15:06:09"
+}

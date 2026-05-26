@@ -1,0 +1,11 @@
+{'type': 
+'四旋翼', 'class': '', 'id': 10001, 'location': [
+        113.9087296238231,
+        22.1992041183558,
+        500.0
+    ], 'speed': [
+        -44.3,
+        -23.2,
+        0.0
+    ], 'acceleration': [], 'threat_value': 0.0, 'threat_grade': '', 'function': '', 'features': ''
+}

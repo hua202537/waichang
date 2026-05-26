@@ -1,0 +1,66 @@
+{
+    "version": "1.0",
+    "description": "干扰机策略配置 - 目标类型与干扰策略映射",
+    "巡航导弹": {
+        "radar": {
+            "suppress": {
+                "rf_atten": "0",
+                "center_freq": "3e9",
+                "signal_file": "SCD/signalCache.siqd"
+            }
+        },
+        "communication": {
+            "suppress": {
+                "rf_atten": "0",
+                "center_freq": "3e9"
+            }
+        }
+    },
+    "四旋翼目标": {
+        "radar": {
+            "suppress": {
+                "rf_atten": "5",
+                "center_freq": "3e9"
+            }
+        },
+        "communication": {
+            "suppress": {
+                "rf_atten": "10",
+                "center_freq": "3e9"
+            }
+        }
+    },
+    "四旋翼": {
+        "communication": {
+            "frequency_hopping": {
+                "channel": 2,
+                "center_freq_hz": "5788250000",
+                "bandwidth_hz": "100000000",
+                "power_db": 8.0,
+                "sweep_step_hz": "500000",
+                "dwell_time_us": 50
+            }
+        },
+        "radar": {
+            "suppress": {
+                "center_freq": "3e9",
+                "snr": 15,
+                "fre_span": "20e6"
+            }
+        }
+    },
+    "其它": {
+        "radar": {
+            "suppress": {
+                "rf_atten": "10",
+                "center_freq": "3e9"
+            }
+        },
+        "communication": {
+            "suppress": {
+                "rf_atten": "15",
+                "center_freq": "3e9"
+            }
+        }
+    }
+}

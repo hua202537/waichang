@@ -1,0 +1,329 @@
+================================================================================
+                    干扰机控制系统 — 使用说明（详细版）
+================================================================================
+本文档对应以 main_window.py 为主界面的 PyQt5 程序；打包后为 out_jammer_control.exe。
+适用对象：操作员、现场调试人员、二次开发人员。
+
+--------------------------------------------------------------------------------
+一、程序是什么、能做什么
+--------------------------------------------------------------------------------
+1. 通过 MQTT 接收上游融合数据（主题以 pg_data_processor_finish 为主），结合
+   策略引擎（strategy_engine.py）与策略封装配置，对雷达/通信干扰机进行
+   分配、转向、干扰模式等控制决策。
+2. 提供图形界面：MQTT 连接、系统启停、干扰总开关、干扰机列表与单台配置、
+   策略封装配置、态势地图、运行日志与数据导出。
+3. 与硬件交互依赖：干扰机 IP 可达、连接管理器（jammer_connection_manager）
+   建立的通道、以及雷达/通讯侧 API（radar_ctl、comm_nav_ctl 等）。
+
+--------------------------------------------------------------------------------
+二、发布包目录与启动方式
+--------------------------------------------------------------------------------
+【目录要求】
+  PyInstaller 打出的文件夹须整包拷贝，勿只复制单个 exe：
+  - out_jammer_control.exe          主程序入口
+  - _internal\                      依赖库与内置资源（勿删、勿改名）
+
+【首次运行】
+  双击 exe 后，程序会把内置默认配置复制到「exe 所在目录」（exe文件在dist目录下），
+  便于修改与持久化（见 app_paths.py 中 initialize_writable_environment）：
+  - jammers_config.json
+  - targeting_strategies.json
+  - jamming_strategies.json
+  - input.json
+  - strategy_encapsulations\         整个策略封装目录（若本地尚无则从包内复制）
+
+【控制台窗口】
+  若 spec 中 console=True，双击后会同时出现黑色命令行窗口与主窗口，属正常；
+  命令行会打印部分调试信息（如 MQTT 主题、print 输出）。
+
+【工作目录与生成文件】
+  - 从资源管理器双击 exe 时，当前工作目录一般为 exe 所在文件夹。
+  - 「导出数据」生成的 干扰机数据_年月日_时分秒.json 默认写在当前工作目录。
+  - MQTT 原始报文落盘目录为当前工作目录下的 mqtt_data\（见 mqtt_client.py
+    中 save_mqtt_message），连接后若消息量大，该目录会快速增长，需定期清理。
+
+--------------------------------------------------------------------------------
+三、主界面布局总览
+--------------------------------------------------------------------------------
+主窗口标题：「干扰机控制系统」。
+
+【区域 A：顶部标签页】
+  1) 「系统控制」—— MQTT、系统启停、干扰开关、策略配置、导出数据、状态与日志
+  2) 「干扰机状态」—— 地图态势、地图范围、开启/关闭干扰（与系统控制页干扰按钮联动）
+
+【区域 B：下方「干扰机配置管理」】（始终可见，在标签页下方）
+  - 表格：选择框、ID、类型、IP、经纬高、默认方位/仰俯、是否激活、配置按钮
+  - 按钮：添加干扰机、编辑选中、移除选中、激活/禁用
+
+--------------------------------------------------------------------------------
+四、各按钮与控件作用（逐项说明）
+--------------------------------------------------------------------------------
+
+■ 标签页「系统控制」
+
+  【MQTT配置】分组
+  - 服务器：MQTT Broker 地址，默认界面占位为 127.0.0.1，请改为现场 Broker。(可以修改为服务器的172.16.10.10)
+  - 端口：默认 1883；若 Broker 使用 TLS/其他端口需与现场一致。（一般默认1883就可以）
+  - 「连接 MQTT」/「断开连接」：
+      * 未连接时点击 → 使用当前填写的地址与端口连接；成功则状态变为
+        「已连接」，按钮文案变为「断开连接」。
+      * 已连接时点击 → 断开连接，状态恢复「未连接」。
+      * 连接成功后客户端会订阅（代码写死在 mqtt_client.py）：
+          pg_data_processor_finish
+          viz_events_steering
+          viz_events_jamming_params
+  - 「状态: …」标签：仅显示 MQTT 是否已连接（颜色绿/红）。
+
+  【系统控制】分组
+  - 「启动系统」/「停止系统」：
+      * 启动前必须同时满足（jammer_controller.start_system）：
+        (1) 至少有一台干扰机在列表中为「激活」状态；
+        (2) MQTT 已成功连接。
+      * 若不满足，日志区会提示例如「没有激活任何干扰机」或「MQTT未连接」。
+      * 启动成功后，系统状态显示为运行中；此后在收到融合数据且条件满足时，
+        才会走自动控制逻辑（见下文「运行逻辑」）。
+      * 停止系统：停止策略引擎侧 jammer 运行循环等（strategy_engine.stop_jammers）。
+
+  - 「开启干扰」/「关闭干扰」（可勾选样式按钮，与「干扰机状态」页同名按钮联动）：
+      * 打开：调用策略引擎开启干扰并生成对各干扰机的开干扰指令序列。
+      * 关闭：生成关干扰指令序列。
+      * 注意：与「系统是否运行」「MQTT 是否连接」是不同概念；实际业务中请
+        按现场规程决定三者先后关系。
+
+  - 「策略配置」：
+      * 打开 StrategyEncapsulationDialog（strategy_encapsulation_dialog.py）。
+      * 用于编辑策略封装、目标响应策略、瞄准策略等（多标签页对话框）。
+      * 修改保存后，一般写入「exe 同目录」下的 strategy_encapsulations 及
+        targeting_strategies.json 等（以对话框内保存路径为准）。
+
+  - 「导出数据」：
+      * 生成文件名形如：干扰机数据_YYYYMMDD_HHMMSS.json
+      * 内容为策略引擎内数据存储导出的融合历史与指令历史等（见 strategy_engine
+        中 DataStorage.export_data）。
+
+  【系统状态】分组
+  - 「系统: 运行中/停止」：反映是否已点击启动系统。
+  - 「目标数量」「活动干扰机」「数据接收」「指令发送」：定时刷新统计
+    （jammer_controller 中计数与引擎状态）。
+  - 下方日志框：彩色文本，显示 INFO/WARNING/ERROR 等；支持自动滚动到底部。
+    说明：代码中存在 export_log 方法拟导出「系统日志」到 txt，但当前主界面
+    未绑定导出日志按钮；如需导出可把 system_log_text 内容复制到记事本，或
+    二次开发增加按钮并改为读取 system_log_text。
+
+■ 标签页「干扰机状态」
+
+  - 地图：显示已激活干扰机位置与波束示意、以及当前 MQTT 解析得到的目标点。
+    切换到此标签时定时器会触发 update_map 刷新（见 update_display）。
+  - 「地图范围」下拉：5km / 10km / 20km，改变显示比例尺。
+  - 「开启干扰」「关闭干扰」：与系统控制页逻辑相同（同一套 toggle_jamming）。
+
+■ 区域「干扰机配置管理」表格与按钮
+
+  - 第一列「选择」：勾选后，「编辑选中」「移除选中」「激活/禁用」针对勾选的行。
+  - 「添加干扰机」：弹出「添加干扰机」对话框（AddJammerDialog）：
+      * 干扰机 ID：自定义字符串，建议有规律如 radar_1、comm_1（雷达配置里
+        曾用 ID 尾部分解析设备号，如 radar_1 → 设备号 1）。
+      * 干扰机类型：下拉 radar（雷达干扰机）或 communication（通信干扰机）。
+      * 干扰模式：当前对话框仅 suppress / deception 两项（与策略里更丰富
+        的模式名可能不一致，以现场配置为准）。
+      * IP：设备或控制通道 IP，激活时会用于 ping 与连接（见下文故障排查）。
+      * 经纬高、默认方位角/仰俯角、是否激活：按实际安装填写。
+      * 「确定」写入引擎并刷新表格；「取消」放弃。
+
+  - 「编辑选中」：
+      * 必须且仅能勾选一行；否则弹窗提示「请选择一个干扰机进行编辑」。
+      * 打开同一对话框，ID 只读，其余可改。
+
+  - 「移除选中」：
+      * 至少勾选一行；确认后从引擎删除对应干扰机。
+
+  - 「激活/禁用」：
+      * 对勾选行切换 is_active。
+      * 激活时：对通信/雷达会尝试 ping IP、建立连接管理器连接；失败则
+        弹窗/日志提示无法连接（见 jammer_controller.toggle_jammer_active）。
+
+  - 每行「配置」按钮（雷达/通信才有）：
+      * 雷达：打开 RadarStrategyDialog，并从 jammer_id 解析 device_num，
+        使用表格中 IP 写入 connection_manager 后弹窗。
+      * 通信：打开 CommunicationJammerDialog，并 reload_jammer_config 读最新 IP。
+
+--------------------------------------------------------------------------------
+五、推荐操作顺序
+--------------------------------------------------------------------------------
+以下顺序符合代码中 start_system 的前置校验，适合从零开始联调：
+
+  步骤 1：放置完整发布目录，首次运行确认 exe 旁已生成/复制好 json 与
+          strategy_encapsulations（若需改默认，直接改这些文件后重启也可）。
+
+  步骤 2：（可选）点击「策略配置」，按任务编辑封装策略、目标响应、触发条件等
+          并保存。若暂用出厂默认，可跳过。
+
+  步骤 3：在「干扰机配置管理」中「添加干扰机」或依赖 jammers_config.json 已有
+          列表，填写正确 IP、类型、经纬等；对需要参与任务的行勾选「选择」，
+          点「激活/禁用」使其变为激活（表格「激活」列显示「是」）。
+          — 若激活失败，先解决网络 ping 与设备在线问题，勿强行启动系统。
+
+  步骤 4：在「MQTT配置」填写现场 Broker 与端口，点「连接 MQTT」，确认状态为
+          「已连接」。
+
+  步骤 5：点「启动系统」。成功则「系统: 运行中」。
+
+  步骤 6：由上游向主题 pg_data_processor_finish 推送符合格式的融合 JSON；
+          观察「数据接收」计数是否增加、日志是否报错、地图是否出现目标。
+
+  步骤 7：需要实际发干扰时，在「系统控制」或「干扰机状态」页点击「开启干扰」；
+          结束发干扰则点「关闭干扰」。
+
+  步骤 8：任务结束建议顺序：「关闭干扰」→「停止系统」→「断开 MQTT」；或直接
+          关闭主窗口（closeEvent 会尝试先停系统再断 MQTT）。
+
+--------------------------------------------------------------------------------
+六、MQTT 消息与过滤逻辑
+--------------------------------------------------------------------------------
+程序在 mqtt_client.py 中对「pg_data_processor_finish」主题做 sensor_type 处理：
+
+  - allowed_sensor_types 默认仅为 {"AA00"}。若 JSON 中 sensor_type 不在白名单，
+    消息会被忽略（日志中可见「忽略非白名单 sensor_type」），界面统计可能不涨。
+  - 若需接收其他类型：修改 mqtt_client.py 中 MQTTClient.__init__ 里
+    self.allowed_sensor_types，例如增加 "AA01" 等（改后需重新运行或重打包）。
+  - sensor_type 为 "AA02" 时：只缓存射频等到内存，用于后续与 AA00 合并，
+    不单独触发完整干扰流程（日志有「记录AA02频率信息」类说明）。
+  - 缺少 sensor_type 字段的融合消息会被忽略。
+
+MQTT 认证：代码中默认 username/password 均为 "1"（client.username_pw_set）。
+若 Broker 要求不同账号，需在 mqtt_client.py 构造里修改或改为从配置文件读取。
+
+每条收到的 MQTT 在解码后会尝试写入 mqtt_data 目录（可能磁盘占用大）。
+
+--------------------------------------------------------------------------------
+七、常见故障与检查清单
+--------------------------------------------------------------------------------
+【1】双击 exe 闪退或提示缺模块
+  - 检查是否缺少 _internal 整个目录；是否被杀软隔离或误删 dll。
+  - 尝试在 cmd 中 cd 到 exe 目录执行 out_jammer_control.exe，查看报错文字。
+
+【2】MQTT 连接失败
+  - ping Broker 机器；检查端口、防火墙、Broker 是否监听 0.0.0.0。
+  - 若返回码 4/5：用户名密码与 Broker 不一致（改 mqtt_client.py）。
+  - 用 MQTTX 等工具同一地址端口订阅，确认本机网络策略允许。
+
+【3】连接 MQTT 成功但「数据接收」始终为 0
+  - 确认发布主题名必须为 pg_data_processor_finish（与代码订阅一致）。
+  - 打开 mqtt_data 下最新文件，看是否收到报文；若有报文但界面无反应，
+    检查 JSON 内 sensor_type 是否在白名单、是否缺字段。
+  - 查看系统日志区 ERROR/WARNING。
+
+【4】启动系统按钮提示未激活干扰机
+  - 在表格中勾选对应行，点「激活/禁用」，确认「激活」列为「是」。
+
+【5】激活干扰机提示 ping 不通或连接失败
+  - 本机 ping 设备 IP；检查网线、网段、设备是否上电。
+  - Windows 防火墙是否阻止 ICMP 或后续 TCP 端口（依连接管理器实现而定）。
+  - IP 是否与 jammers_config.json / 表格中一致；改 IP 后建议再点一次编辑保存
+    或重新激活。
+
+【6】地图不显示或异常
+  - 需有有效经纬度；切换到「干扰机状态」标签后定时刷新地图。
+  - 控制台若打印「更新地图失败」可复制堆栈联系开发人员。
+
+【7】策略已改但行为未变
+  - 确认改的是 exe 同目录下已复制出来的 strategy_encapsulations，而不是
+    仅改了源码工程未同步到运行目录。
+  - 部分逻辑可能缓存配置，可尝试重启程序或查看策略引擎是否提供 reload。
+
+【8】mqtt_data 占满磁盘
+  - 定期删除或归档 mqtt_data；或修改 mqtt_client.save_mqtt_message 关闭/改路径。
+
+--------------------------------------------------------------------------------
+八、配置文件说明（可脱离界面直接改）
+--------------------------------------------------------------------------------
+以下路径均指「打包后 exe 所在目录」（WRITABLE_DIR）：
+
+  jammers_config.json
+    干扰机列表与参数；与界面表格应保持一致性；激活时会再读 IP。
+
+  targeting_strategies.json
+    瞄准相关策略。
+
+  jamming_strategies.json
+    干扰模式参数等。注意：JammingStrategyDialog（jamming_strategy_dialog.py）
+    使用 os.path.dirname(__file__) 定位该文件，源码运行时在同目录；打包后
+    __file__ 位于 _internal 下时，对话框可能读写的是 _internal 内的副本，而
+    非 exe 旁由 app_paths 复制出来的那份。若现场要以 exe 目录为准，需改代码
+    改为 os.path.join(WRITABLE_DIR, "jamming_strategies.json") 等与 app_paths 一致。
+
+  input.json
+    其他输入参数（依策略引擎引用为准）。
+
+  strategy_encapsulations\
+    - 各类「应对….json」封装文件
+    - 条件\ 下 Python 条件脚本（如 distance.py 等）
+    - response_strategies\target_response_strategies.json
+    - response_strategies\trigger_conditions.json
+
+修改 JSON 时注意 UTF-8 编码、逗号与引号合法；改坏会导致解析失败，日志中可见。
+
+--------------------------------------------------------------------------------
+九、二次开发：哪些代码常改、怎么改
+--------------------------------------------------------------------------------
+【界面与流程】
+  main_window.py
+    - MQTT 默认占位：约 1293 行 mqtt_broker_edit 默认文本、1301 行端口。
+    - 各按钮已在前文对应；增加「导出日志」可把按钮接到 export_log，并把
+      self.log_text 改为 self.system_log_text.toPlainText()（当前为潜在 bug）。
+    - 地图比例：setup_status_tab 中 scale_combo 条目。
+    - 定时器间隔：MainWindow 中 QTimer 的间隔毫秒（控制状态刷新频率）。
+
+【MQTT 与数据】
+  mqtt_client.py
+    - broker/port 默认值（界面会覆盖 set_config）。
+    - self.username / self.password
+    - self.default_subscribe_topics — 增删订阅主题。
+    - self.allowed_sensor_types — 融合数据白名单。
+    - self._throttle_interval_ms — 消息节流间隔。
+    - save_mqtt_message — 是否落盘、保存目录名。
+
+【业务控制】
+  jammer_controller.py
+    - default_target_type、jammer_assignment_mode 等默认策略行为。
+    - start_system / toggle_jamming 的前置条件与顺序（改前评估对安全的影响）。
+
+  strategy_engine.py
+    - 决策核心：目标解析、干扰机分配、转向、封装策略调用等；改动影响面大，
+      建议配合日志与单元测试。
+
+【连接与设备】
+  jammer_connection_manager.py
+    - ping 逻辑、连接超时、端口与协议。
+
+  radar_ctl\、comm_nav_ctl\
+    - 与真实设备 API、IP、端口映射。
+
+【策略封装 UI】
+  strategy_encapsulation_dialog.py
+    - 模式列表 RADAR_MODES、COMM_MODES 及中文映射、默认参数块。
+
+  jamming_strategy_dialog.py
+    - 设备默认 IP 列表 self.devices、RADAR_MODE_PARAMS、COMM_MODE_PARAMS。
+
+【路径与打包】
+  app_paths.py
+    - CONFIG_FILES、initialize_writable_environment 行为（首启复制规则）。
+
+  out_jammer_control.spec
+    - datas：随包资源；hiddenimports：隐式导入。
+    - console=True/False：是否显示黑色控制台。
+    - 改 spec 后执行：python -m PyInstaller --noconfirm --clean out_jammer_control.spec
+
+【未接线的遗留代码（知悉即可）】
+  main_window.open_jammer_config 与 JammerConfigWindow：当前主界面无按钮调用，
+  若需要独立「干扰机配置大窗口」可自行加菜单或按钮连接。
+
+十、文档修订说明
+--------------------------------------------------------------------------------
+编写依据：main_window.py、jammer_controller.py、mqtt_client.py、strategy_engine.py、
+app_paths.py、strategy_encapsulation_dialog.py 等当前工程版本。
+若代码升级，请以实际源码为准核对按钮文案与校验逻辑。
+
+================================================================================
+
